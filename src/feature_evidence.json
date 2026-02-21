@@ -1,0 +1,44 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-diagnose-and-fix-the-unable-to-load-redirect-configuration-error-appearing-on-the-redirect-page-by-ensuring-the-backend-redirecturl-query-returns-a-valid-response-and-the-frontend-properly-handles-the-data",
+      "featureTitle": "Diagnose and fix the 'Unable to load redirect configuration' error appearing on the redirect page by ensuring the backend redirectUrl query returns a valid response and the frontend properly handles the data",
+      "files": [
+        "frontend/src/hooks/useQueries.ts",
+        "frontend/src/pages/RedirectPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-14"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-ensure-the-frontend-usequeries-ts-redirecturl-query-hook-properly-handles-the-backend-response-format-and-includes-comprehensive-error-logging",
+      "featureTitle": "Ensure the frontend useQueries.ts redirectUrl query hook properly handles the backend response format and includes comprehensive error logging",
+      "files": [
+        "frontend/src/hooks/useQueries.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-16"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

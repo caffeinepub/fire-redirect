@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.625rem;
+        
+        /* Free Fire Theme - Light Mode */
+        --background: 0.98 0 0;
+        --foreground: 0.15 0 0;
+        --card: 1 0 0;
+        --card-foreground: 0.15 0 0;
+        --popover: 1 0 0;
+        --popover-foreground: 0.15 0 0;
+        
+        /* Fire Orange Primary */
+        --primary: 0.65 0.22 35;
+        --primary-foreground: 1 0 0;
+        
+        /* Fire Yellow Secondary */
+        --secondary: 0.85 0.18 85;
+        --secondary-foreground: 0.15 0 0;
+        
+        --muted: 0.96 0 0;
+        --muted-foreground: 0.50 0 0;
+        --accent: 0.85 0.18 85;
+        --accent-foreground: 0.15 0 0;
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        --border: 0.90 0 0;
+        --input: 0.90 0 0;
+        --ring: 0.65 0.22 35;
+        
+        /* Fire theme colors */
+        --fire-orange: 0.65 0.22 35;
+        --fire-yellow: 0.85 0.18 85;
+        --fire-dark: 0.15 0 0;
+        --fire-glow: 0.70 0.25 40;
+    }
+
+    .dark {
+        /* Free Fire Theme - Dark Mode */
+        --background: 0.10 0 0;
+        --foreground: 0.98 0 0;
+        --card: 0.15 0 0;
+        --card-foreground: 0.98 0 0;
+        --popover: 0.12 0 0;
+        --popover-foreground: 0.98 0 0;
+        
+        /* Fire Orange Primary */
+        --primary: 0.70 0.25 40;
+        --primary-foreground: 0.98 0 0;
+        
+        /* Fire Yellow Secondary */
+        --secondary: 0.88 0.20 85;
+        --secondary-foreground: 0.15 0 0;
+        
+        --muted: 0.20 0 0;
+        --muted-foreground: 0.65 0 0;
+        --accent: 0.25 0 0;
+        --accent-foreground: 0.98 0 0;
+        --destructive: 0.704 0.191 22.216;
+        --destructive-foreground: 0.98 0 0;
+        --border: 0.25 0 0;
+        --input: 0.25 0 0;
+        --ring: 0.70 0.25 40;
+        
+        /* Fire theme colors */
+        --fire-orange: 0.70 0.25 40;
+        --fire-yellow: 0.88 0.20 85;
+        --fire-dark: 0.08 0 0;
+        --fire-glow: 0.75 0.28 45;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Rajdhani', sans-serif;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+        font-family: 'Bebas Neue', sans-serif;
+        letter-spacing: 0.05em;
+    }
+}
+
+@layer components {
+    .fire-glow {
+        box-shadow: 
+            0 0 20px oklch(var(--fire-orange) / 0.5),
+            0 0 40px oklch(var(--fire-orange) / 0.3),
+            0 0 60px oklch(var(--fire-orange) / 0.1);
+    }
+    
+    .fire-glow-yellow {
+        box-shadow: 
+            0 0 20px oklch(var(--fire-yellow) / 0.5),
+            0 0 40px oklch(var(--fire-yellow) / 0.3),
+            0 0 60px oklch(var(--fire-yellow) / 0.1);
+    }
+    
+    .fire-text-gradient {
+        background: linear-gradient(135deg, 
+            oklch(var(--fire-orange)), 
+            oklch(var(--fire-yellow))
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+    
+    .fire-bg-gradient {
+        background: linear-gradient(135deg, 
+            oklch(var(--fire-orange) / 0.9), 
+            oklch(var(--fire-yellow) / 0.9)
+        );
+    }
+    
+    .fire-border-glow {
+        border: 2px solid oklch(var(--fire-orange));
+        box-shadow: 
+            0 0 10px oklch(var(--fire-orange) / 0.5),
+            inset 0 0 10px oklch(var(--fire-orange) / 0.2);
+    }
+}
+
+@layer utilities {
+    .animate-pulse-glow {
+        animation: pulse-glow 2s ease-in-out infinite;
+    }
+    
+    .animate-fire-flicker {
+        animation: fire-flicker 1.5s ease-in-out infinite;
+    }
+    
+    @keyframes pulse-glow {
+        0%, 100% {
+            opacity: 1;
+            filter: brightness(1);
+        }
+        50% {
+            opacity: 0.8;
+            filter: brightness(1.2);
+        }
+    }
+    
+    @keyframes fire-flicker {
+        0%, 100% {
+            opacity: 1;
+            transform: scale(1);
+        }
+        25% {
+            opacity: 0.9;
+            transform: scale(1.02);
+        }
+        50% {
+            opacity: 1;
+            transform: scale(0.98);
+        }
+        75% {
+            opacity: 0.95;
+            transform: scale(1.01);
+        }
+    }
+}

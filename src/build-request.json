@@ -1,0 +1,74 @@
+{
+  "kind": "build_request",
+  "title": "Fix 'Unable to load redirect configuration' error",
+  "projectName": "Vanakam Da Pulla",
+  "priority": "high",
+  "requirements": [
+    {
+      "id": "REQ-14",
+      "text": "Diagnose and fix the 'Unable to load redirect configuration' error appearing on the redirect page by ensuring the backend redirectUrl query returns a valid response and the frontend properly handles the data",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "Error \n\nUnable to load redirect configuration \n\nFixe it"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The redirect page loads without showing the 'Unable to load redirect configuration' error message",
+        "The backend redirectUrl query endpoint returns a valid URL response",
+        "The frontend successfully fetches and processes the redirect configuration",
+        "Users are automatically redirected after the countdown timer completes"
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "text": "Verify the backend main.mo actor has a default redirect URL value set and the getRedirectUrl query function returns it correctly",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The backend redirectUrl stable variable is initialized with a default value",
+        "The getRedirectUrl query function returns the stored redirect URL without errors",
+        "The query function is publicly accessible without authentication requirements"
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "text": "Ensure the frontend useQueries.ts redirectUrl query hook properly handles the backend response format and includes comprehensive error logging",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The useRedirectUrl hook correctly deserializes the backend response",
+        "Error states are properly caught and logged to the console",
+        "The query retry logic functions as configured (3 retries with exponential backoff)",
+        "Loading and error states are correctly exposed to consuming components"
+      ]
+    }
+  ],
+  "constraints": [
+    "Maintain the existing password-based admin authentication system (admin123)",
+    "Preserve the Free Fire themed UI styling and animations",
+    "Keep the 5-second countdown timer functionality intact",
+    "Do not reintroduce Internet Identity authentication"
+  ],
+  "nonGoals": [
+    "Changing the visual theme or branding",
+    "Modifying the admin panel UI beyond what's needed for the fix",
+    "Adding new authentication methods",
+    "Implementing user profile or role management features"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

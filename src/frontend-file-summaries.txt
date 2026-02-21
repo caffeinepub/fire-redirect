@@ -1,0 +1,15 @@
+{
+  "frontend/src/index.css": "Global styles with Free Fire theme using OKLCH colors (orange #FF6B00, yellow #FFD700, dark backgrounds), custom Google Fonts (Bebas Neue, Rajdhani), and fire-themed utility classes for glows, gradients, and animations.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with Free Fire theme colors, gaming fonts, custom animations (pulse-glow, fire-flicker), and fire-glow shadow utilities.",
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, ThemeProvider wrapper, and routes for redirect page (/) and admin panel (/admin).",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for backend operations including useGetRedirectUrl (public query with retry logic) and useUpdateRedirectUrl (admin mutation), with comprehensive error logging and proper method name (setRedirectUrl) matching the backend interface.",
+  "frontend/src/components/FireBackground.tsx": "Full-screen background component displaying the generated fire-themed background image with animated overlays, gradients, and vignette effects.",
+  "frontend/src/components/FireLogo.tsx": "Animated logo component displaying the generated fire logo with pulsing glow effects and flicker animation.",
+  "frontend/src/components/CountdownTimer.tsx": "Countdown timer component with Free Fire styling, featuring animated rings, particles, and gradient text that counts down before triggering redirect.",
+  "frontend/src/components/LoginButton.tsx": "Internet Identity login/logout button with Free Fire theme styling, gradient backgrounds, and glow effects.",
+  "frontend/src/components/ProfileSetup.tsx": "Modal component for first-time user profile setup, prompting authenticated users to enter their name with Fire Fire themed styling.",
+  "frontend/src/components/AccessDeniedScreen.tsx": "Full-screen access denied page for unauthorized admin panel access, featuring Fire Fire theme with shield icon and login button.",
+  "frontend/src/pages/RedirectPage.tsx": "Main redirect page displaying \"VANAKAM DA PULLA\" title with countdown timer, enhanced error handling for invalid/undefined URLs, and user-friendly messages with retry functionality and admin panel link.",
+  "frontend/src/pages/AdminPanel.tsx": "Admin control panel with password authentication displaying \"VANAKAM DA PULLA\" branding (removed \"WELCOME TO\" prefix) and redirect URL management functionality.",
+  "frontend/index.html": "HTML entry point with updated page title \"VANAKAM DA PULLA\" (removed \"WELCOME TO\" prefix)."
+}

@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 11,
+  "summary": "A redirect website with an ultra Free Fire theme",
+  "architectural_notes": [
+    "Admin panel uses simple password authentication (admin123) instead of Internet Identity"
+  ],
+  "known_issues": [
+    "Error message 'Unable to load redirect configuration' appearing on website"
+  ],
+  "isFixRequest": true,
+  "existing_features": [
+    {
+      "id": "feature-create-a-redirect-website-that-automatically-redirects-users-to-a-configurable-target-url",
+      "title": "Create a redirect website that automatically redirects users to a configurable target URL",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-an-ultra-free-fire-visual-theme-with-vibrant-orange-and-yellow-gradients-dynamic-energy-effects-and-gaming-inspired-typography-throughout-the-interface",
+      "title": "Implement an ultra Free Fire visual theme with vibrant orange and yellow gradients, dynamic energy effects, and gaming-inspired typography throughout the interface",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-a-countdown-or-loading-animation-styled-with-free-fire-theme-before-redirect-occurs",
+      "title": "Display a countdown or loading animation styled with Free Fire theme before redirect occurs",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-admin-panel-to-configure-the-redirect-target-url-with-authentication-via-internet-identity",
+      "title": "Create an admin panel to configure the redirect target URL with authentication via Internet Identity",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-internet-identity-authentication-with-simple-password-authentication-using-the-password-admin123-for-admin-panel-access",
+      "title": "Replace Internet Identity authentication with simple password authentication using the password 'admin123' for admin panel access",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-internet-identity-related-components-and-hooks-from-the-frontend-including-loginbutton-useinternetidentity-and-profilesetup",
+      "title": "Remove Internet Identity related components and hooks from the frontend including LoginButton, useInternetIdentity, and ProfileSetup",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-html-document-title-in-frontend-index-html-from-fire-redirect-to-welcome-to-vanakam-da-pulla",
+      "title": "Update the HTML document title in frontend/index.html from 'Fire Redirect' to 'WELCOME TO VANAKAM DA PULLA'",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-any-visible-fire-redirect-branding-text-in-the-frontend-ui-components-to-display-welcome-to-vanakam-da-pulla-instead",
+      "title": "Update any visible 'Fire Redirect' branding text in the frontend UI components to display 'WELCOME TO VANAKAM DA PULLA' instead",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-website-branding-in-frontend-src-pages-redirectpage-tsx-to-display-only-vanakam-da-pulla-without-the-welcome-to-prefix",
+      "title": "Update the website branding in frontend/src/pages/RedirectPage.tsx to display only 'VANAKAM DA PULLA' without the 'WELCOME TO' prefix",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-fix-the-failed-to-redirect-please-contact-admin-error-on-the-redirect-page-by-ensuring-proper-error-handling-fallback-url-configuration-and-displaying-appropriate-user-feedback-when-redirect-fails",
+      "title": "Fix the 'FAILED TO REDIRECT PLEASE CONTACT ADMIN' error on the redirect page by ensuring proper error handling, fallback URL configuration, and displaying appropriate user feedback when redirect fails",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-verify-the-backend-redirecturl-query-in-frontend-src-pages-redirectpage-tsx-handles-loading-and-error-states-properly-ensuring-the-redirect-executes-only-when-a-valid-url-is-fetched",
+      "title": "Verify the backend redirectUrl query in frontend/src/pages/RedirectPage.tsx handles loading and error states properly, ensuring the redirect executes only when a valid URL is fetched",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-diagnose-and-fix-the-unable-to-load-redirect-configuration-error-appearing-on-the-redirect-page-by-ensuring-the-backend-redirecturl-query-returns-a-valid-response-and-the-frontend-properly-handles-the-data",
+      "title": "Diagnose and fix the 'Unable to load redirect configuration' error appearing on the redirect page by ensuring the backend redirectUrl query returns a valid response and the frontend properly handles the data",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-frontend-usequeries-ts-redirecturl-query-hook-properly-handles-the-backend-response-format-and-includes-comprehensive-error-logging",
+      "title": "Ensure the frontend useQueries.ts redirectUrl query hook properly handles the backend response format and includes comprehensive error logging",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create redirect website with ultra Free Fire theme",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Set redirect URL to https://ff-payaluga-o5y.caffeine.xyz",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Change admin panel authentication from Internet Identity to simple password (admin123)",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Update the default redirect URL in the backend to 'https://ff-payaluga-o5y.caffeine.xyz'",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Update the backend to remove Internet Identity and user profile related functionality, keeping only redirect URL management with password-based admin access",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Change website display name from 'Fire Redirect' to 'WELCOME TO VANAKAM DA PULLA'",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Remove 'WELCOME TO' prefix from website name, keeping only 'VANAKAM DA PULLA'",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Fix the 'FAILED TO REDIRECT PLEASE CONTACT ADMIN' error that is currently showing",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Fix 'Unable to load redirect configuration' error",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Verify the backend main.mo actor has a default redirect URL value set and the getRedirectUrl query function returns it correctly",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Fire Redirect",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,46 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Fix 'Unable to load redirect configuration' error",
+  "requirements": [
+    {
+      "id": "REQ-14",
+      "summary": "Diagnose and fix the 'Unable to load redirect configuration' error by ensuring proper data fetching and error handling in the redirect page",
+      "acceptanceCriteria": [
+        "The redirect page loads without showing the 'Unable to load redirect configuration' error message",
+        "The backend redirectUrl query endpoint returns a valid URL response",
+        "The frontend successfully fetches and processes the redirect configuration",
+        "Users are automatically redirected after the countdown timer completes"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/RedirectPage.tsx",
+          "operation": "modify",
+          "description": "Review and fix the redirect URL fetching logic to properly handle the backend response. Ensure error states are displayed correctly and that the component waits for data before attempting redirect. Add comprehensive error logging to diagnose the 'Unable to load redirect configuration' issue. Verify that the useRedirectUrl hook is being called correctly and its loading/error states are properly handled."
+        },
+        {
+          "path": "frontend/src/hooks/useQueries.ts",
+          "operation": "modify",
+          "description": "Review and enhance the useRedirectUrl query hook to ensure it correctly deserializes the backend getRedirectUrl response (which returns a string). Verify error handling and logging are comprehensive. Ensure the query is properly enabled and the retry logic (3 retries with exponential backoff) functions as configured. Confirm that loading and error states are correctly exposed to consuming components."
+        }
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "summary": "Ensure the frontend useQueries.ts redirectUrl query hook properly handles the backend response format and includes comprehensive error logging",
+      "acceptanceCriteria": [
+        "The useRedirectUrl hook correctly deserializes the backend response",
+        "Error states are properly caught and logged to the console",
+        "The query retry logic functions as configured (3 retries with exponential backoff)",
+        "Loading and error states are correctly exposed to consuming components"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/hooks/useQueries.ts",
+          "operation": "modify",
+          "description": "Enhance error handling and logging in the useRedirectUrl hook. Ensure the hook correctly processes the string response from backend.getRedirectUrl(). Add detailed console error logging for debugging. Verify that the retry configuration (retry: 3, retryDelay: exponential backoff) is working as expected. Ensure loading, error, and data states are properly returned to consuming components."
+        }
+      ]
+    }
+  ]
+}
